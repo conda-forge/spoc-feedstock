@@ -3,7 +3,7 @@ schema_version: 1
 context:
   python_min: "3.13"
   name: spoc
-  version: "0.9.0"
+  version: "0.10.0"
 
 package:
   name: ${{ name|lower }}
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/spoc-${{ version }}.tar.gz
-  sha256: f24ac1e513182c3c77aaef6adc096658b4903e344bf56306c8e9ad8c2ec4dbd1
+  sha256: 100e7fe371082b8db593e54bf8606ac63aed93d46042c1e15f717d2778cca82f
 
 build:
   number: 0
